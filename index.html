@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Diagnostic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="dashboard">
+        <header class="topbar">
+            <div>
+                <h1>TV DIAGNOSTIC</h1>
+                <p>SMART TV CONTROL CENTER</p>
+            </div>
+            <span class="status">SYSTEM READY</span>
+        </header>
+
+        <section class="welcome">
+            <h2>Painel de diagnóstico</h2>
+            <p>Selecione uma ferramenta para começar.</p>
+        </section>
+
+        <section class="modules">
+            <button class="module" onclick="openModule('imagem')">
+                <span>01</span>
+                <h3>DIAGNÓSTICO DE IMAGEM</h3>
+                <p>Testes visuais da tela</p>
+            </button>
+
+            <button class="module" onclick="openModule('audio')">
+                <span>02</span>
+                <h3>DIAGNÓSTICO DE ÁUDIO</h3>
+                <p>Testes de reprodução sonora</p>
+            </button>
+
+            <button class="module" onclick="openModule('sistema')">
+                <span>03</span>
+                <h3>INFORMAÇÕES DO SISTEMA</h3>
+                <p>Dados disponíveis da televisão</p>
+            </button>
+
+            <button class="module" onclick="openModule('relatorios')">
+                <span>04</span>
+                <h3>RELATÓRIOS</h3>
+                <p>Resultados dos diagnósticos</p>
+            </button>
+        </section>
+
+        <footer>
+            TV DIAGNOSTIC v1.0.0 | LG webOS
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

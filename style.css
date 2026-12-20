@@ -1,0 +1,101 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080d18;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard {
+    width: 100%;
+    min-height: 100vh;
+    padding: 45px 65px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #25334a;
+    padding-bottom: 25px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: #55aaff;
+}
+
+.topbar p {
+    color: #8192aa;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.status {
+    color: #46e6a2;
+    border: 1px solid #247d60;
+    padding: 10px 16px;
+    font-size: 12px;
+}
+
+.welcome {
+    margin: 45px 0 30px;
+}
+
+.welcome h2 {
+    font-size: 27px;
+}
+
+.welcome p {
+    color: #8998ad;
+}
+
+.modules {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.module {
+    background: #111d30;
+    border: 1px solid #263d5d;
+    border-radius: 10px;
+    color: white;
+    text-align: left;
+    padding: 25px;
+    min-height: 145px;
+    cursor: pointer;
+}
+
+.module:focus,
+.module:hover {
+    border-color: #55aaff;
+    background: #172944;
+}
+
+.module span {
+    color: #55aaff;
+    font-size: 13px;
+}
+
+.module h3 {
+    font-size: 17px;
+    margin: 14px 0 8px;
+}
+
+.module p {
+    color: #8998ad;
+    font-size: 13px;
+}
+
+footer {
+    margin-top: 45px;
+    color: #53647d;
+    font-size: 11px;
+}
